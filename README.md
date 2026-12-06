@@ -95,7 +95,7 @@ pharmapro-provenance-rdbms/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pharmapro-provenance-rdbms.git
+   git clone https://github.com/hemaryahmed/pharmapro-provenance-rdbms.git
    cd pharmapro-provenance-rdbms
    ```
 2. Run the setup script in SQL\*Plus or SQL Developer. It creates all tables, audit tables,
